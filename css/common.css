@@ -49,6 +49,7 @@ img {
     margin-right: auto;
     border-radius: 20px;
     transition: 0.1s;
+    cursor: pointer;
 }
 /* 주황색 버튼 */
 .btn-orange {

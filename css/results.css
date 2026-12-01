@@ -63,8 +63,10 @@ body {
     border-radius: 20px;
 }
 
-.result .lecture img {
+.result a img {
+    display: block;
     width: 100%;
+    height: auto;
     margin-bottom: 40px;
 }
 
